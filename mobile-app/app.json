@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "AI Customer CRM",
+    "slug": "ai-customer-crm",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "scheme": "aicustomercrm",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许选择客户相关图片。",
+          "cameraPermission": "允许拍照上传客户相关图片。"
+        }
+      ]
+    ]
+  }
+}
